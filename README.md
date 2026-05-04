@@ -38,7 +38,7 @@ To work, the script needs:
 
 # Screenshots
 
-![ss1](https://raw.githubusercontent.com/raphaeltannous/screenshots/main/mpv-copyStuff/example_01.png)
-![ss2](https://raw.githubusercontent.com/raphaeltannous/screenshots/main/mpv-copyStuff/example_02.png)
-![ss4](https://raw.githubusercontent.com/raphaeltannous/screenshots/main/mpv-copyStuff/example_04.png)
-![ss5](https://raw.githubusercontent.com/raphaeltannous/screenshots/main/mpv-copyStuff/example_05.png)
+![ss1](https://readmes-cdn.riyt.dev/mpv-copyStuff/example-01.jpg)
+![ss2](https://readmes-cdn.riyt.dev/mpv-copyStuff/example-02.jpg)
+![ss3](https://readmes-cdn.riyt.dev/mpv-copyStuff/example-03.jpg)
+![ss4](https://readmes-cdn.riyt.dev/mpv-copyStuff/example-04.jpg)
