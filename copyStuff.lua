@@ -131,11 +131,7 @@ end
 
 -- Copy Full Filename Path
 local function copyFullPath()
-    if platform == WINDOWS then
-        full_path = string.format("%s\\%s", mp.get_property_osd("working-directory"), mp.get_property_osd("path"))
-    else
-        full_path = string.format("%s/%s", mp.get_property_osd("working-directory"), mp.get_property_osd("path"))
-    end
+    local full_path = mp.get_property_osd("path")
 
     if set_clipboard(full_path) then
         mp.osd_message(string.format("Full Filename Path Copied to Clipboard: %s", full_path))
