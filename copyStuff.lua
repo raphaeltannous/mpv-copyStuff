@@ -16,7 +16,7 @@ UNIX = 3
 local function platform_type()
     local utils = require 'mp.utils'
     local workdir = utils.to_string(mp.get_property_native("working-directory"))
-    mp.msg.debug(string.format("The workdir is: %s"), workdir)
+    mp.msg.debug(string.format("The workdir is: %s", workdir))
 
     -- Support drive letter and UNC path for windows.
     if string.match(workdir, "^\"%a:\\") or string.match(workdir, "^\"\\\\") then
