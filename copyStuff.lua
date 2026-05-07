@@ -16,9 +16,12 @@ UNIX = 3
 local function platform_type()
     local utils = require 'mp.utils'
     local workdir = utils.to_string(mp.get_property_native("working-directory"))
-    if string.find(workdir, "\\") then
+
+    if string.match(workdir, "^%a:\\") then
+        mp.msg.debug("The platform is windows")
         return WINDOWS
     else
+        mp.msg.debug("The platform is unix")
         return UNIX
     end
 end
