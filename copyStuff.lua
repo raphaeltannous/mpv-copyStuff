@@ -66,10 +66,6 @@ local function get_clipboard_cmd()
     end
 end
 
-local function divmod(a, b)
-    return a / b, a % b
-end
-
 local function set_clipboard(text)
     if platform == WINDOWS then
         mp.commandv("run", "powershell", "set-clipboard", table.concat({'"', text, '"'}))
@@ -87,12 +83,8 @@ end
 
 -- Copy Time
 local function copyTime()
-    local time_pos = mp.get_property_number("time-pos")
-    local minutes, remainder = divmod(time_pos, 60)
-    local hours, minutes = divmod(minutes, 60)
-    local seconds = math.floor(remainder)
-    local milliseconds = math.floor((remainder - seconds) * 1000)
-    local time = string.format("%02d:%02d:%02d.%03d", hours, minutes, seconds, milliseconds)
+    local time = mp.get_property_osd("time-pos/full")
+
     if set_clipboard(time) then
         mp.osd_message(string.format("Time Copied to Clipboard: %s", time))
     else
